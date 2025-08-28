@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfólio da Joyce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Barra de Acessibilidade -->
+    <div class="acessibilidade">
+        <button onclick="alterarFonte(1)">A+</button>
+        <button onclick="alterarFonte(-1)">A-</button>
+        <button onclick="resetarFonte()">A</button>
+        <button onclick="alternarContraste()">Contraste</button>
+    </div>
+
+    <header>
+        <h1>Portfólio da Joyce</h1>
+    </header>
+
+    <section class="foto">
+        <img src="img/img perfil .jpg" alt="Foto da Joyce">
+    </section>
+
+    <section class="sobre">
+        <h2>Quem sou eu</h2>
+        <p>Me chamo Joyce, tenho 17 anos e estudo na Escola Mario Leandro.<br>
+        Sou responsável com meus deveres e dou o meu melhor em tudo.</p>
+    </section>
+
+    <section class="habilidades">
+        <h2>Habilidades</h2>
+        <ul>
+            <li>Toco instrumentos</li>
+            <li>Tenho facilidade de aprender algumas coisas</li>
+            <li>Responsável</li>
+            <li>Focada</li>
+        </ul>
+    </section>
+
+    <section class="projetos">
+        <h2>Meus Projetos</h2>
+        <div class="galeria">
+            <div>
+                <img src="img/img arte.jpg" alt="Projeto Efeito Monalisa">
+                <p><strong>Arte Interativa com P5.js</strong><br>Aula: Efeito Monalisa (21/02/2025)</p>
+            </div>
+            <div>
+                <img src="img/img corrida 1.jpg" alt="Projeto Jogo de Corrida 1">
+                <p><strong>Jogo de Corrida (Parte 1)</strong><br>Aula: Organizando o código (27/03/2025)</p>
+            </div>
+            <div>
+                <img src="img/img corrida 2.jpg" alt="Projeto Jogo de Corrida 2">
+                <p><strong>Jogo de Corrida (Parte 2)</strong><br>Aula: Criando mais personagens (29/04/2025)</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contato">
+        <h2>Entre em Contato</h2>
+        <p>Email: 00001109357722sp@al.educacao.sp.gov.br</p>
+    </section>
+
+    <footer>
+        <p>OBRIGADA!</p>
+    </footer>
+
+    <script>
+        let tamanhoFonte = 100;
+
+        function alterarFonte(valor) {
+            tamanhoFonte += valor * 10;
+            document.body.style.fontSize = tamanhoFonte + "%";
+        }
+
+        function resetarFonte() {
+            tamanhoFonte = 100;
+            document.body.style.fontSize = "100%";
+        }
+
+        function alternarContraste() {
+            document.body.classList.toggle("contraste");
+        }
+    </script>
+</body>
+</html>
